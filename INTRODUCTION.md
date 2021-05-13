@@ -60,6 +60,7 @@ When the machine is first booted, the user is asked to set the dose times for al
 
 ## COMPONENTS AND SUBCOMPONENTS NEEDED FOR THE PROJECT
 
+
 |SLNO|COMPONENTS|MECHANICAL/ELECTRICAL|WORKING PRINCIPLE|LINKS|                 
 |----|----------|---------------------|-----------------|-----|
 |01.|Aurdino UNO|Electrical|It is a microcontroller that can be programmed for performing a desired task|https://www.arduino.cc/en/guide/introduction|
