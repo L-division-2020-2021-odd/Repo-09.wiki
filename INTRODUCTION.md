@@ -8,9 +8,27 @@ It is a kind of computerized medicine storage system which can be easily accesse
 ## EXISTING SOLUTION FOR MEDICINE DISPENSING MACHINE
 ### 1. Medicine automated dispensing system Athos™ Dosys
 Athos™ Dosys satisfies the necessity of Medical Institutions that wanted the security and availability provided by medicament automated dispensing systems without the details and additions that increase the cost and complexity.
+
 ![https://img.medicalexpo.com/images_me/photo-g/106000-16437483.webp](https://img.medicalexpo.com/images_me/photo-g/106000-16437483.webp)
+
 The Main Cabinet is the automated dispensing cabinet for storing and controlling medications and pharmacy supplies.
 Its highly flexible configurations allow up to 14 subframes with a wide variety of degrees of security and bin sizes
+
+### 2. Hero automatic medicine dispenser
+![https://i0.wp.com/post.healthline.com/wp-content/uploads/2021/03/1008747-8-Pill-Dispensers-to-Keep-Your-Week-on-Track-Hero-Automatic-Pill-Dispenser.png?w=840&h=840](https://i0.wp.com/post.healthline.com/wp-content/uploads/2021/03/1008747-8-Pill-Dispensers-to-Keep-Your-Week-on-Track-Hero-Automatic-Pill-Dispenser.png?w=840&h=840)
+
+This dispenser offers audible and visual reminders when it’s time to take medication. There’s also an app to remind you or a caregiver. It has an optional PIN password to keep medications safely locked away until it’s time to take them.
+
+### 3. e-Pill MedSmart Plus
+![https://i0.wp.com/post.healthline.com/wp-content/uploads/2021/03/1008747-8-Pill-Dispensers-to-Keep-Your-Week-on-Track-e-Pill-MedSmart-Plus.png?w=840&h=840](https://i0.wp.com/post.healthline.com/wp-content/uploads/2021/03/1008747-8-Pill-Dispensers-to-Keep-Your-Week-on-Track-e-Pill-MedSmart-Plus.png?w=840&h=840)
+
+This dispenser is locked by a key, preventing someone from taking medications before the designated time. With up to six daily alarms, individuals are notified in a friendly voice that it’s time to take their medication (with light alarms as well) when the proper time comes. When the pills are ready to be removed, the machine is clearly marked where to press.
+
+### 4. MedaCube
+![https://i0.wp.com/post.healthline.com/wp-content/uploads/2021/03/1008747-8-Pill-Dispensers-to-Keep-Your-Week-on-Track-MedaCube.png?w=840&h=840](https://i0.wp.com/post.healthline.com/wp-content/uploads/2021/03/1008747-8-Pill-Dispensers-to-Keep-Your-Week-on-Track-MedaCube.png?w=840&h=840)
+
+MedaCube arrives fully assembled with a touch screen for programming. It offers audio and visual cues (along with the option of phone call reminders) when it’s time to take medications, and caregivers can even record personal voice prompts. Caregivers can receive notifications of missed doses and low supplies. They can also access a complete online chart of dosages. If the device is dropped or tampered with, it will automatically lock down and send a notification to caregivers.
+
 
 ## COMPONENTS AND SUBCOMPONENTS NEEDED FOR THE PROJECT
 |SLNO|COMPONENTS|MECHANICAL/ELECTRICAL|WORKING PRINCIPLE|LINKS|                 
