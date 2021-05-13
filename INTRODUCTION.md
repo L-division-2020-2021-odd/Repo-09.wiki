@@ -57,7 +57,9 @@ When the machine is first booted, the user is asked to set the dose times for al
 
 7. https://create.arduino.cc/projecthub/com-bros/smartypill-the-smart-pill-dispenser-for-everyone-c3a478
 
+
 ## COMPONENTS AND SUBCOMPONENTS NEEDED FOR THE PROJECT
+
 |SLNO|COMPONENTS|MECHANICAL/ELECTRICAL|WORKING PRINCIPLE|LINKS|                 
 |----|----------|---------------------|-----------------|-----|
 |01.|Aurdino UNO|Electrical|It is a microcontroller that can be programmed for performing a desired task|https://www.arduino.cc/en/guide/introduction|
