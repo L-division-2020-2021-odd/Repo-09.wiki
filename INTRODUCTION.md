@@ -6,6 +6,9 @@ A hospital needs to automate the process of dispensing medicines to the patients
 It is a kind of computerized medicine storage system which can be easily accessed by the people in emergency without approaching any pharmacy, this machine can be easy installed in the remote areas like long highways, desert areas, remote tribal areas and rural areas. It is a microcontroller and motor based system to dispense the medicines when accessed by the user through an input event, the data pertaining to the medicine storage can be ascertained from the remote area and based on that information refilling the machine can be easily done.
 
 ## EXISTING SOLUTION FOR MEDICINE DISPENSING MACHINE
+### 1. Medicine automated dispensing system Athos™ Dosys
+Athos™ Dosys satisfies the necessity of Medical Institutions that wanted the security and availability provided by medicament automated dispensing systems without the details and additions that increase the cost and complexity.
+
 
 ## COMPONENTS AND SUBCOMPONENTS NEEDED FOR THE PROJECT
 |SLNO|COMPONENTS|MECHANICAL/ELECTRICAL|WORKING PRINCIPLE|LINKS|                 
