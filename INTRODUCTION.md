@@ -80,3 +80,20 @@ This product features 6 separate pill containers for all your different pills. I
 |11.|Soldering iron|Electrical|Used to join wires and melt other stuff||
 |12.|Breadboard|Electrical|Breadboards are designed to work with through-hole electronic components. These components have long metal leads that are designed to be inserted through holes in a printed circuit board (PCB) that are plated with a thin copper coating, which allows the components' leads to be soldered to the board.|https://www.sciencebuddies.org/science-fair-projects/references/how-to-use-a-breadboard#:~:text=Breadboards%20are%20designed%20to%20work,be%20soldered%20to%20the%20board.|
 |13.|Wood screws, Super Glue, Double Sided Tape, Unfinished Wood box||To keep everything in place so as to make it look good and sleek||
+
+## MAKE SURE THAT THE INFORMATION YOU COLLECT ARE RECENT ENOUGH.
+
+As per during the research, the information mentioned are of the year 2019-2020.
+
+## OBSERVE IN LOCAL MARKET, ONLINE MARKET AND VARIOUS LABS OF THE COLLEGE AND IN AND AROUND YOUR LOCALITY TO FIND OUT RELEVANT HINTS AND IDEAS WHICH CAN BE HELPFUL FOR YOUR PROJECT. LIST OUT AT LEAST 5 SUCH OBSERVATIONS, FOR EACH OBSERVATION GIVE BRIEF DESCRIPTION WITH IMAGES.
+
+### Local market places :-
+
+1. Tweaklabs :- Over exploration lab, KLE Technological University campus, Hubli.
+
+### Online market places :-
+
+1. Flipkart
+2. Amazon India
+3. Snap deal
+4. https://www.amazon.com/Pill-MedSmart-Automatic-Dispenser-Alarms/dp/B07VYVYS2B?dchild=1&keywords=e-Pill+MedSmart+Plus&qid=1615532480&sr=8-7&linkCode=ll1&tag=best-pill-dispensers-20&linkId=b44675a9e53081489914eaac82326a71&language=en_US&ref_=as_li_ss_tl&correlationId=6dec6689-dfac-4c1b-ac39-7b1fa01b97ba
