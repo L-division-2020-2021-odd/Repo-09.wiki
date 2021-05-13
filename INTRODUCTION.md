@@ -29,7 +29,7 @@ This dispenser is locked by a key, preventing someone from taking medications be
 
 MedaCube arrives fully assembled with a touch screen for programming. It offers audio and visual cues (along with the option of phone call reminders) when it’s time to take medications, and caregivers can even record personal voice prompts. Caregivers can receive notifications of missed doses and low supplies. They can also access a complete online chart of dosages. If the device is dropped or tampered with, it will automatically lock down and send a notification to caregivers.
 
-## Have you gone through any DIY project?
+## HAVE YOU GONE THROUGH ANY DIY PROJECT?
 
 ### 1. Automatic Pill Dispenser:-
 As most pill dispensers are expensive this DIY Automatic pill dispenser was designed in such a way that it will be easy to use and also affordable. It doesn't have any buttons because it will be controlled via wifi using the BLYNK app. It has a dispenser that has 14 slots, which means the pills will last for a week, assuming two people will take one pill in the evening. The 18650 battery will be responsible for powering the electronics, and it can be charged via USB type C.
@@ -41,6 +41,21 @@ When the machine is first booted, the user is asked to set the dose times for al
 
 ![](https://hackster.imgix.net/uploads/attachments/1139524/_pBoJSiHv1y.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
 
+## REFFERED LINKS TO THE WEDSITES FOR DETAILED INFORMATION :-
+
+1. https://www.healthline.com/health/pill-dispenser
+
+2. https://www.medicalexpo.com/prod/apd-sa/product-106000-705869.html
+
+3. https://join.herohealth.com/qjzo-g/manage-my-meds/?correlationId=676c2a1a-0607-446e-9177-3d0d407217e9
+
+4. https://www.medacube.com/technology/?correlationId=441a7eee-f77b-40b6-bab2-0d0de79a5935
+
+5. https://www.hackster.io/ardutronic123/diy-automatic-pill-dispenser-d53564
+
+6. https://create.arduino.cc/projecthub/mihir-khara/medicine-reminder-and-vending-machine-18f063?ref=search&ref_id=medicine%20dispensing%20machine&offset=0
+
+7. https://create.arduino.cc/projecthub/com-bros/smartypill-the-smart-pill-dispenser-for-everyone-c3a478
 
 ## COMPONENTS AND SUBCOMPONENTS NEEDED FOR THE PROJECT
 |SLNO|COMPONENTS|MECHANICAL/ELECTRICAL|WORKING PRINCIPLE|LINKS|                 
