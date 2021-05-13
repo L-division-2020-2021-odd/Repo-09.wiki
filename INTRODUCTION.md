@@ -83,7 +83,7 @@ This product features 6 separate pill containers for all your different pills. I
 
 ## MAKE SURE THAT THE INFORMATION YOU COLLECT ARE RECENT ENOUGH.
 
-As per during the research, the information mentioned are of the year 2019-2020.
+As per during the research, the information mentioned are of the year 2020-2021.
 
 ## OBSERVE IN LOCAL MARKET, ONLINE MARKET AND VARIOUS LABS OF THE COLLEGE AND IN AND AROUND YOUR LOCALITY TO FIND OUT RELEVANT HINTS AND IDEAS WHICH CAN BE HELPFUL FOR YOUR PROJECT. LIST OUT AT LEAST 5 SUCH OBSERVATIONS, FOR EACH OBSERVATION GIVE BRIEF DESCRIPTION WITH IMAGES.
 
