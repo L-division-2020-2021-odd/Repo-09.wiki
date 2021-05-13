@@ -9,6 +9,7 @@ It is a kind of computerized medicine storage system which can be easily accesse
 ### 1. Medicine automated dispensing system Athos™ Dosys
 Athos™ Dosys satisfies the necessity of Medical Institutions that wanted the security and availability provided by medicament automated dispensing systems without the details and additions that increase the cost and complexity.
 ![https://img.medicalexpo.com/images_me/photo-g/106000-16437483.webp](https://img.medicalexpo.com/images_me/photo-g/106000-16437483.webp)
+![https://img.medicalexpo.com/images_me/photo-pc/106000-16437483.webp](https://img.medicalexpo.com/images_me/photo-pc/106000-16437483.webp)
 
 
 ## COMPONENTS AND SUBCOMPONENTS NEEDED FOR THE PROJECT
