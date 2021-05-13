@@ -3,7 +3,7 @@
 A hospital needs to automate the process of dispensing medicines to the patients due to the lack of staff and to reduce the human effort. The machine must be dispensed based on the inputs fed by the doctor as per the prescription.
 
 ## INTRODUCTION ABOUT MEDICINE DISPENSING MACHINE
-It is a kind of computerized medicine storage system which can be easily accessed by the people in emergency without approaching any pharmacy, this machine can be easy installed in the remote areas like long highways, desert areas, remote tribal areas and rural areas. It is a microcontroller and motor based system to dispense the medicines when accessed by the user through an input event, the data pertaining to the medicine storage can be ascertained from the remote area and based on that information refilling the machine can be easily done.
+These days in this fast moving world, appliances that are automatic are being preferred. There is no doubt that these medicine vending machines can improve the efficiency of medication distribution and they have the capacity to minimize the medication errors. A medicine dispensing machine is a kind of computerized medicine storage system which can be easily accessed by the people in emergency without approaching any pharmacy, this machine can be easy installed in the remote areas like long highways, desert areas, remote tribal areas and rural areas. It is a microcontroller and motor based system to dispense the medicines when accessed by the user through an input event, the data pertaining to the medicine storage can be ascertained from the remote area and based on that information refilling the machine can be easily done.
 
 ## EXISTING SOLUTION FOR MEDICINE DISPENSING MACHINE
 ### 1. Medicine automated dispensing system Athos™ Dosys
@@ -40,6 +40,10 @@ As most pill dispensers are expensive this DIY Automatic pill dispenser was desi
 When the machine is first booted, the user is asked to set the dose times for all the doses of each day. If two racks are used, up to 28 Doses can be stored in a single refill. Each day, 4 doses can be delivered according to the time set. The LCD displays upcoming doses. The rotary encoder is used to set the time for each dose. Servo motors are used to deliver the medicine to rack and clear the rack if the patient misses the dose. The IR sensor is used to detect the time at which the dose is dropped and taken by the patient and the data is stored in SD card in.csv format. Once the dose is delivered, the speaker plays a tone (a custom audio clip which is dubbing of person reminding to take the dose, followed by a ringtone) to alert the patient to take the dose. LED also blinks repeatedly to provide visual output.
 
 ![](https://hackster.imgix.net/uploads/attachments/1139524/_pBoJSiHv1y.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
+
+### 3. SmartyPill: The Smart Pill Dispenser:-
+This product features 6 separate pill containers for all your different pills. It dispenses water along with pills for convenience using off the shelf water bottles. It also has customizable LED lights and built in speaker to announce when pills should be taken. On the product, there is a built in display for the user to see when pills need to be taken. It is also cheaper than competing products on the market with similar feature sets. It is also extremely simple to use: Just set and stay connected. As multiple people can use this device, it's cost effectiveness is a major improvement over other existing products. By having a modular design, it allows the user to buy pill containers for just the pill types they need thus saving the money.
+![](https://hackster.imgix.net/uploads/attachments/905778/IMG_1275.JPG?auto=compress%2Cformat&w=900&h=675&fit=min)
 
 ## REFFERED LINKS TO THE WEDSITES FOR DETAILED INFORMATION :-
 
