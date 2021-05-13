@@ -2,6 +2,9 @@
 ## NEED STATEMENT
 A hospital needs to automate the process of dispensing medicines to the patients due to the lack of staff and to reduce the human effort. The machine must be dispensed based on the inputs fed by the doctor as per the prescription.
 
+## INTRODUCTION ABOUT MEDICINE DISPENSING MACHINE
+It is a kind of computerized medicine storage system which can be easily accessed by the people in emergency without approaching any pharmacy, this machine can be easy installed in the remote areas like long highways, desert areas, remote tribal areas and rural areas. It is a microcontroller and motor based system to dispense the medicines when accessed by the user through an input event, the data pertaining to the medicine storage can be ascertained from the remote area and based on that information refilling the machine can be easily done.
+
 ## EXISTING SOLUTION FOR MEDICINE DISPENSING MACHINE
 
 ## COMPONENTS AND SUBCOMPONENTS NEEDED FOR THE PROJECT
