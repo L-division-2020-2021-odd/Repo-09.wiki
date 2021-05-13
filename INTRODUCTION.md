@@ -97,3 +97,22 @@ As per during the research, the information mentioned are of the year 2019-2020.
 2. Amazon India
 3. Snap deal
 4. https://www.amazon.com/Pill-MedSmart-Automatic-Dispenser-Alarms/dp/B07VYVYS2B?dchild=1&keywords=e-Pill+MedSmart+Plus&qid=1615532480&sr=8-7&linkCode=ll1&tag=best-pill-dispensers-20&linkId=b44675a9e53081489914eaac82326a71&language=en_US&ref_=as_li_ss_tl&correlationId=6dec6689-dfac-4c1b-ac39-7b1fa01b97ba
+
+## COST ESTIMATION OF COMPONENTS
+
+|Sl.No.|Components|Price|
+|------|----------|-----|
+|01.| Aurdino Uno|Rs. 999/-|
+|02.|Motor-driver Module|Rs. 399/-|
+|03.|SG90 9G Servo|Rs. 120/-|
+|04.|Stepper Motor|Rs. 450/-|
+|05.|DS1302 RTC Module|Rs. 220/-|
+|06.|Jumper wires|Rs. 50/-|
+|07.|IIC 1602 LCD|Rs. 200/-|
+|08.|Legs|Rs. 250/-|
+|09.|RFID Module|Rs. 150/-|
+|10.|Pushbuttons|Rs. 75/-|
+|11.|Soldering iron|Rs. 200/-|
+|12.|Breadboard|Rs. 69/-|
+|13.|Wood screws, Super Glue, Double Sided Tape, Unfinished Wood box|Rs. 250/-|
+||TOTAL|Rs. 3432/-|
