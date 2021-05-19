@@ -35,7 +35,7 @@ A hospital needs to automate the process of dispensing medicines to the patients
 ### Problem definition version 1.1 :-
 Design a semi-automatic medical dispensing machine that is able to do the hygiene dispensing process and is user-friendly. It should be portable and designed in such a way that it will be used at hospitals to serve patients of all age categories by dispensing the pills as per the user preference.
 
-## IDENTIFYING CONSTRAINTS
+## 1.4 IDENTIFYING CONSTRAINTS
 
 |Sl.No|Constraints|
 |-----|-----------|
