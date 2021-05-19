@@ -22,7 +22,7 @@ A hospital needs to automate the process of dispensing medicines to the patients
 |15.|What is the minimum time required for dispensing a medicine?|Nearly 30 seconds|Constraint|
 |16.|Do you want alerting system indicating that the medicine is dispensed?|Yes|Function|
 
-## 1.3 Identifying Client's Objectives
+## 1.1 IDENTIFYING CLIENT'S OBJECTIVES
 |Sl.No.|Objectives|
 |------|----------|
 |01|Machine should be hygiene.|
