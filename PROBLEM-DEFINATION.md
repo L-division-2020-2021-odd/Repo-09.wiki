@@ -6,7 +6,7 @@ A hospital needs to automate the process of dispensing medicines to the patients
 |Sl.No|QUESTIONS|ANSWERS|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
 |01.|What is the Maximum budget?|The Maximum Budget should be 4000.|Constraint|
-|02.|What is the key point to be involved in the machine?|Hygiene|Objective|
+|02.|What is the key point to be involved in the machine?|Clean and hygiene|Objective|
 |03.|What should be the size?|Approximately 1.5*1.5*1.5 feet|Constraint|
 |04.|Should it be fixed or portable?|Portable|Objective|
 |05.|What should be its storage capacity?|Approximately 100 pills|Constraint|
