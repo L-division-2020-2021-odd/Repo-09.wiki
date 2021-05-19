@@ -35,6 +35,9 @@ A hospital needs to automate the process of dispensing medicines to the patients
 |04.|Materials to be used|Materials used to build must be non toxic and light weight.|
 |05.|Features|It should dispense pills and also alert the user that the pill is dispensed and also about the shortage of pills.|
 
+***
+
+
 ## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
 |Sl.No.|Objectives|
 |------|----------|
