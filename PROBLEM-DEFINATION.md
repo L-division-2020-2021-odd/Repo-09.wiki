@@ -6,6 +6,21 @@ A hospital needs to automate the process of dispensing medicines to the patients
 |Sl.No|QUESTIONS|ANSWERS|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
 |01.|What is the Maximum budget?|The Maximum Budget should be 4000.|Constraint|
-|02.|
+|02.|What is the key point to be involved in the machine?|Hygiene|Objective|
+|03.|What should be the size?|Approximately 1.5*1.5*1.5 feet|Constraint|
+|04.|Should it be fixed or portable?|Portable|Objective|
+|05.|What should be its storage capacity?|Approximately 100 pills|Constraint|
+|06.|What kind of medicine should it serve?|Pills|Function|
+|07.|Should the machine be user friendly?|Yes|Ojective|
+|08.|Do you want alerting system indicating the shortage of pills?|Yes|Function|
+|09.|Should the machine be automatic or manual?|The machine should be semi automatic|Objective|
+|10.|What should be the weight of the machine?|Nearly 2kg|Constraint|
+|11.|What type of patients does it serve?|All age category|Objective|
+|12.|Where is the machine used?|Hospitals|Ojective|
+|13.|What type of pills does it serve?|User preference|Objective|
+|14.|By what time should the project be delivered?|2 months|Constraint|
+|15.|What is the minimum time required for dispensing a medicine?|Nearly 30 seconds|Constraint|
+|16.|Do you want alerting system indicating that the medicine is dispensed?|Yes|Function|
+
 
  
