@@ -31,9 +31,20 @@ A hospital needs to automate the process of dispensing medicines to the patients
 |04|Machine should be Semi-automatic.|
 |05|The machine should serve patients of all age categories.|
 |06|The machine should be used at hospitals.|
-|07|The machine should serve pills as per the user preference.|
+|07|The machine should serve pills as per the user's preference.|
 ### Problem definition version 1.1 :-
-Design a semi-automatic medical dispensing machine which is able to do hygiene dispensing process and is user-friendly. It should be portable  and designed in such a way that it will be used at hospitals to serve the patients of all age categories by dispensing the pills as per the user preference.
+Design a semi-automatic medical dispensing machine that is able to do the hygiene dispensing process and is user-friendly. It should be portable and designed in such a way that it will be used at hospitals to serve patients of all age categories by dispensing the pills as per the user preference.
+
+## IDENTIFYING CONSTRAINTS
+
+|Sl.No|Constraints|
+|-----|-----------|
+|01.|Maximum budget for the project is 4000|
+|02.|The size of the project should be approximately 1.5 * 1.5 * 1.5 feet.|
+|03.|The storage capacity of the dispenser should be approximately 100 pills.|
+|04.|The weight of the machine should be about 2Kgs|
+|05.|The project should be delivered in about 2 months|
+|06.|Minimum time required for dispensing a medicine should be about 30 seconds.|
 
  
 
