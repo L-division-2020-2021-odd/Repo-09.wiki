@@ -26,7 +26,8 @@ A hospital needs to automate the process of dispensing medicines to the patients
 
 ***
 
-## 1.2 Basic Survey and requirements
+## 1.2 BASIC SURVEY AND REQUIRNMENTS 
+
 |Sl.No|Observation from Surveys|Requirements|
 |-----|------------------------|------------|
 |01.|Cost|Machine should be built with minimum budget.|
