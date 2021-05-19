@@ -22,5 +22,20 @@ A hospital needs to automate the process of dispensing medicines to the patients
 |15.|What is the minimum time required for dispensing a medicine?|Nearly 30 seconds|Constraint|
 |16.|Do you want alerting system indicating that the medicine is dispensed?|Yes|Function|
 
+## 1.3 Identifying Client's Objectives
+|Sl.No.|Objectives|
+|------|----------|
+|01|Machine should be hygiene.|
+|02|Machine should be portable.|
+|03|Machine should be User-friendly.|
+|04|Machine should be Semi-automatic.|
+|05|The machine should serve patients of all age categories.|
+|06|The machine should be used at hospitals.|
+|07|The machine should serve pills as per the user preference.|
+### Problem definition version 1.1 :-
+Design a semi-automatic medical dispensing machine which is able to do hygiene dispensing process and is user-friendly. It should be portable  and designed in such a way that it will be used at hospitals to serve the patients of all age categories by dispensing the pills as per the user preference.
+
+ 
+
 
  
