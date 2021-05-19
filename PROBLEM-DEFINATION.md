@@ -3,7 +3,7 @@ A hospital needs to automate the process of dispensing medicines to the patients
 
 ***
 
-## QUESTIONS AND ANSWERS
+## 1.1 QUESTIONS AND ANSWERS
 
 |Sl.No|QUESTIONS|ANSWERS|Objective/Function/Constraint|
 |-----|---------|-------|-----------------------------|
