@@ -75,9 +75,9 @@ A hospital needs to automate the process of dispensing medicines to the patients
 |02.|Machine should indicate the shortage of pills by the alarm.|
 |03.|Machine should indicate the completion of the process.|
 
-### Problem Defination Version 1.3:-
-Design a semi-automatic medical dispensing machine that dispenses pills and is able to do the hygiene dispensing process and is user-friendly. It should be portable and designed in such a way that it will be used at hospitals to serve patients of all age categories by dispensing the pills as per the user's preference. The machine should be approximately 1.5 * 1.5 * 1.5 feet in size and should weigh about 2 kilos. The dispenser should have a storage capacity of 100 pills and the minimum time taken to dispense the medicine should be 30 seconds. Also, the project should be delivered in 2 months.
-The machine should have an alarming system that indicates the shortage of pills in the dispenser and also the completion of the process of dispensing pills.
+### Problem Definition Version 1.3:-
+*Design a semi-automatic medical dispensing machine that dispenses pills and is able to do the hygiene dispensing process and is user-friendly. It should be portable and designed in such a way that it will be used at hospitals to serve patients of all age categories by dispensing the pills as per the user's preference. The machine should be approximately 1.5 * 1.5 * 1.5 feet in size and should weigh about 2 kilos. The dispenser should have a storage capacity of 100 pills and the minimum time taken to dispense the medicine should be 30 seconds. Also, the project should be delivered in 2 months.
+The machine should have an alarming system that indicates the shortage of pills in the dispenser and also the completion of the process of dispensing pills.*
 
 
  
