@@ -1,6 +1,8 @@
 ## NEED STATEMENT
 A hospital needs to automate the process of dispensing medicines to the patients due to the lack of staff and to reduce the human effort. The machine must be dispensed based on the inputs fed by the doctor as per the prescription.
 
+***
+
 ## QUESTIONS AND ANSWERS
 
 |Sl.No|QUESTIONS|ANSWERS|Objective/Function/Constraint|
@@ -21,6 +23,8 @@ A hospital needs to automate the process of dispensing medicines to the patients
 |14.|By what time should the project be delivered?|2 months|Constraint|
 |15.|What is the minimum time required for dispensing a medicine?|Nearly 30 seconds|Constraint|
 |16.|Do you want alerting system indicating that the medicine is dispensed?|Yes|Function|
+
+***
 
 ## 1.2 Basic Survey and requirements
 |Sl.No|Observation from Surveys|Requirements|
@@ -62,4 +66,3 @@ Design a semi-automatic medical dispensing machine that is able to do the hygien
  
 
 
- 
