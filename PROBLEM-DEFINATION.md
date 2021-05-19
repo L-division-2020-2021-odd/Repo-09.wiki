@@ -22,6 +22,15 @@ A hospital needs to automate the process of dispensing medicines to the patients
 |15.|What is the minimum time required for dispensing a medicine?|Nearly 30 seconds|Constraint|
 |16.|Do you want alerting system indicating that the medicine is dispensed?|Yes|Function|
 
+## 1.2 Basic Survey and requirements
+|Sl.No|Observation from Surveys|Requirements|
+|-----|------------------------|------------|
+|01.|Cost|Machine should be built with minimum budget.|
+|02.|Weight of machine|It should be easy to carry and portable|
+|03.|Operation|The machine should serve pills within 30 seconds.|
+|04.|Materials to be used|Materials used to build must be non toxic and light weight.|
+|05.|Features|It should dispense pills|
+
 ## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
 |Sl.No.|Objectives|
 |------|----------|
