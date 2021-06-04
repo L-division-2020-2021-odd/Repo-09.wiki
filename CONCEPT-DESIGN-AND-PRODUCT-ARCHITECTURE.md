@@ -1,3 +1,17 @@
+## 1.1 Establishing Functions:-
+
+|Sl.No.|Functions|
+|------|---------|
+|1.|Accept input from the user|
+|2.|Store pills|
+|3.|Check pill availability|
+|4.|Refilling pills|
+|5.|Dispensing pills|
+|6.|Collect the pill|
+|7.|Indicate on/off|
+|8.|Alerting shortage of pills|
+|9.|Alerting dispensing of pills|
+
 ## ESTABLISHING MEANS –MORPHOLOGICAL CHART
 
 |SL.NO|SUB-FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
