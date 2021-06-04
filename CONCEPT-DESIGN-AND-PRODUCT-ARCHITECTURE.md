@@ -17,6 +17,7 @@
 |SL.NO|SUB-FUNCTIONS|MEANS 1|MEANS 2|MEANS 3|MEANS 4|
 |-----|-------------|-------|-------|-------|-------|
 |01.|Indicate On/Off|LED Indicator|LCD Screen Display|Recorded Messages||
+|||![](https://www.prayogindia.in/wp-content/uploads/2018/06/5-mm-green-led-light-prayogindia.jpg)|
 |02.|Alerting Shortage|Indicate On/Off|LED Indicator|LCD Screen Display|Buzzer|Speaker|
 |03.|Alertind dispensing|Indicate On/Off|LED Indicator|LCD Screen Display|Buzzer|Speaker|
 |04.|Store pills A/B|Cubical Containers(stack)|Cylindrical Containers|Pill Bottles|Individual compartment|
